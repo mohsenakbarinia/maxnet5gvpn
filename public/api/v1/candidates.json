@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_epoch": 1797727042,
+  "generated_at_epoch": 1797833172,
   "generated_by": "MAXNET5G Lightweight Auto-VPN Collector",
   "supported_protocols": [
     "VLESS",
@@ -10,22 +10,10 @@
   ],
   "candidates": [
     {
-      "protocol": "VMESS",
-      "uri": "vmess://ewogICAgImFkZCI6ICI2Mi42MC4yMTcuMTc5IiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAiNjIuNjAuMjE3LjE3OSIsCiAgICAiaWQiOiAiMjc4NDg3MzktN2U2Mi00MTM4LTlmZDMtOTM4YTYzOTY0YjZiIiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL1E2MXNTMTdERGVveVBJcFQ4aGV6UmpuSHhYZVFvYmJmaXV1b2xPWSIsCiAgICAicG9ydCI6IDc3NzcsCiAgICAicHMiOiAi8J+HqfCfh6pERS02Mi42MC4yMTcuMTc5LTExNDciLAogICAgInRscyI6ICIiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==",
-      "latency_ms": 95,
-      "network_compatibility": 0.75
-    },
-    {
       "protocol": "TROJAN",
-      "uri": "trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-94.177.131.173-0280",
-      "latency_ms": 184,
+      "uri": "trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-94.177.131.173-5802",
+      "latency_ms": 182,
       "network_compatibility": 0.92
-    },
-    {
-      "protocol": "VMESS",
-      "uri": "vmess://ewogICAgImFkZCI6ICIzaC1rYXpha2hzdGFuMS4wOXZwbi5jb20iLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICIzaC1rYXpha2hzdGFuMS4wOXZwbi5jb20iLAogICAgImlkIjogIjU2N2Y0YmU1LTEyYWItNDJlMS1iOGQ5LWRiNmZkMWZkZDMxYyIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi92bWVzcy8iLAogICAgInBvcnQiOiA4MCwKICAgICJwcyI6ICLwn4ew8J+Hv0taLTM4LjEwNy4yMzQuNTctMTE1MCIsCiAgICAidGxzIjogIiIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9",
-      "latency_ms": 231,
-      "network_compatibility": 0.75
     }
   ]
 }
