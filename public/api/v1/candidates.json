@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_epoch": 1798846159,
+  "generated_at_epoch": 1798861190,
   "generated_by": "MAXNET5G Lightweight Auto-VPN Collector",
   "supported_protocols": [
     "VLESS",
@@ -12,7 +12,7 @@
     {
       "protocol": "TROJAN",
       "uri": "trojan://dc59711e-f5c9-4c4f-a5e7-502a0c785561@216.167.38.175:443?security=tls&sni=216-167-38-175.sslip.io#%F0%9F%87%BA%F0%9F%87%B8US-216.167.38.175-2796",
-      "latency_ms": 152,
+      "latency_ms": 73,
       "network_compatibility": 0.92
     }
   ]
